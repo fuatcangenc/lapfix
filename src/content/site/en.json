@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "LapFix | Laptop Screen, Battery & Keyboard Repair in Basaksehir, Istanbul",
+    "description": "LapFix repairs laptops in Basaksehir, Istanbul. Screen replacement, battery replacement and keyboard repair, with ports fixed too. Tell us the model and the problem to book.",
+    "locale": "en"
+  },
+  "topbar": {
+    "notice": "Laptop repairs in Basaksehir",
+    "hours": "Book a repair time that suits you"
+  },
+  "nav": {
+    "emergency": "Urgent Repairs",
+    "repairs": "All Repairs",
+    "renovations": "Screen Replacement",
+    "landlords": "Battery Replacement",
+    "commercial": "Keyboard Repair",
+    "about": "About us",
+    "allTrades": "Our Services",
+    "openMenu": "Open menu",
+    "primary": "Primary"
+  },
+  "promo": {
+    "strong": "Tell us your laptop model and the problem.",
+    "text": "We'll confirm the repair and a time to bring it in"
+  },
+  "actions": {
+    "call": "Call us",
+    "booking": "Request a booking",
+    "viewServices": "View all our services",
+    "readArticle": "Read Article",
+    "viewAllArticles": "View all articles",
+    "subscribe": "Subscribe",
+    "contact": "Contact us",
+    "backHome": "Back to the home page",
+    "sendRequest": "Send request",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "LapFix.\nLaptop repairs in Basaksehir.",
+    "text": "Screen replacement, battery replacement, keyboard repair and ports.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "I need help with",
+    "formValue": "screen replacement",
+    "formCta": "Request a booking",
+    "features": [
+      {
+        "label": "Screens, Batteries, Keyboards"
+      },
+      {
+        "label": "Ports Repaired Too"
+      },
+      {
+        "label": "Basaksehir, Istanbul"
+      },
+      {
+        "label": "Clear, Plain Advice"
+      }
+    ]
+  },
+  "services": {
+    "label": "OUR SERVICES",
+    "title": "Laptop repairs, done properly",
+    "intro": "One team for the problems a laptop throws at you, from a cracked screen to a battery that won't hold charge.",
+    "explore": "Explore",
+    "empty": "Can't see the repair you need?",
+    "emptyCta": "View all our services",
+    "badge": "Service",
+    "whatWeDo": "What we do",
+    "whatToExpect": "What to expect",
+    "bookTitle": "Book a repair",
+    "bookText": "Tell us your laptop model and what is going on, and we will confirm a time for you to bring it in."
+  },
+  "emergency": {
+    "title": "Laptop playing up? Tell us what's wrong",
+    "text": "Describe the problem and we'll tell you what the repair involves. Call now to",
+    "textStrong": "book a repair.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "A laptop being checked on a LapFix workbench"
+  },
+  "testimonials": {
+    "label": "REVIEWS",
+    "title": "What our customers say...",
+    "intro": "Real people, real reviews. We're proud to be",
+    "introStrong": "rated Excellent",
+    "introAfter": "by our customers. Reviews will appear here once we have them.",
+    "items": []
+  },
+  "stats": {
+    "title": "How we work...",
+    "items": [
+      {
+        "value": "3",
+        "text": "Core repairs: screen, battery and keyboard. Ports too.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "1",
+        "text": "Point of contact, from first call to collection.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "100%",
+        "text": "Clear explanation before any work starts.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Screens",
+        "note": "Replacement"
+      },
+      {
+        "name": "Batteries",
+        "note": "Replacement"
+      },
+      {
+        "name": "Keyboards",
+        "note": "Repair"
+      },
+      {
+        "name": "Ports",
+        "note": "Repair"
+      },
+      {
+        "name": "Laptops",
+        "note": "Repair"
+      },
+      {
+        "name": "Advice",
+        "note": "Plain English"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Basaksehir\nIstanbul",
+    "title": "Where we are",
+    "text": "Ready to get started? Tell us your district or",
+    "linkLabel": "view all locations",
+    "linkHref": "/locations/",
+    "placeholder": "Enter your district",
+    "cta": "Search",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "LapFix workshop and Basaksehir skyline",
+    "badge": "Service area",
+    "intro": "We repair laptops in Basaksehir, Istanbul. Pick your area for local details and the repairs we do most there.",
+    "areas": "Service areas",
+    "servicesIn": "Services we offer in {place}",
+    "whereWeOffer": "Where we offer {service}",
+    "faq": "Frequently asked questions",
+    "directions": "Directions & local details",
+    "all": "View all areas",
+    "postcode": "Enter your district",
+    "search": "Search",
+    "bandTitle": "Serving Basaksehir, Istanbul"
+  },
+  "why": {
+    "eyebrow": "WHY CHOOSE LAPFIX",
+    "title": "We're here for you when you need us",
+    "items": [
+      {
+        "title": "Screen Replacement",
+        "text": "Cracked or dead display? We replace the screen so you can see your work again.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Battery Replacement",
+        "text": "Battery draining fast or not charging? We swap it for one that holds its charge.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Keyboard Repair",
+        "text": "Sticky, dead or damaged keys? We repair the keyboard so typing feels right again.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Ports Repaired Too",
+        "text": "Loose charging port or dead USB? Tell us and we'll take a look.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Book your laptop repair",
+    "text": "Tell us your laptop model and the problem. We'll confirm the repair and a time for you to bring it in.",
+    "note": "No repair starts without your go-ahead.",
+    "cta": "FIND OUT MORE",
+    "badgeTop": "BOOK",
+    "badgeBig": "REPAIR",
+    "badgeBottom": "NOW",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "A laptop open on a repair bench with tools beside it"
+  },
+  "blog": {
+    "title": "Laptop tips and updates",
+    "text": "Looking for advice? Read our helpful laptop care hints and tips, and keep up to date with LapFix.",
+    "cta": "View all articles",
+    "read": "Read Article",
+    "readTime": "min read",
+    "empty": "No articles yet."
+  },
+  "finalCta": {
+    "title": "We're here to help",
+    "text": "Tell us what's wrong with your laptop and we'll get the repair sorted. Call now to",
+    "textStrong": "book a repair in minutes.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "A LapFix team member taking a call"
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Book a repair",
+    "intro": "Tell us what is going on. Send your laptop model and the problem, and we will confirm a time for you to bring it in.",
+    "form": {
+      "name": "Your name",
+      "phone": "Phone number",
+      "email": "Email address",
+      "postcode": "District",
+      "service": "What do you need help with?",
+      "message": "Tell us your laptop model and the problem",
+      "submit": "Send request",
+      "note": "We only use these details to arrange your repair."
+    },
+    "details": [
+      {
+        "label": "Phone",
+        "value": "Call us to book"
+      },
+      {
+        "label": "Email",
+        "value": "Message us to book"
+      },
+      {
+        "label": "Office",
+        "value": "Basaksehir, Istanbul"
+      },
+      {
+        "label": "Hours",
+        "value": "Book a time that suits you"
+      }
+    ]
+  },
+  "about": {
+    "label": "ABOUT US",
+    "title": "About LapFix",
+    "intro": "LapFix repairs laptop screens, batteries and keyboards in Basaksehir, Istanbul. Tell us what's wrong and we'll tell you what we can do.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "LapFix laptop repair in Basaksehir",
+    "values": [
+      {
+        "title": "One team, three repairs",
+        "text": "Screens, batteries and keyboards handled in one place, so you don't have to shop around."
+      },
+      {
+        "title": "Clear before we start",
+        "text": "We check the fault and tell you what needs doing before we begin."
+      },
+      {
+        "title": "Careful with your laptop",
+        "text": "Your laptop is checked in and looked after while it's with us."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "7",
+        "text": "Days a week you can ask us about a repair"
+      },
+      {
+        "value": "3",
+        "text": "Core repairs: screen, battery and keyboard"
+      },
+      {
+        "value": "4",
+        "text": "Simple steps from booking to collection"
+      },
+      {
+        "value": "1",
+        "text": "Shop in Basaksehir, Istanbul"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "OUR SERVICES",
+      "title": "Screen, battery and keyboard repairs",
+      "intro": "We repair laptop screens, batteries and keyboards. Pick a repair to see what is involved."
+    },
+    "blog": {
+      "label": "NEWS",
+      "title": "News and updates",
+      "intro": "Laptop care advice and repair updates."
+    },
+    "about": {
+      "label": "ABOUT US",
+      "title": "About LapFix",
+      "intro": "Laptop repair in Basaksehir, Istanbul."
+    },
+    "contact": {
+      "label": "CONTACT",
+      "title": "Contact us",
+      "intro": "Call, email or send the form and we will get back to you."
+    },
+    "search": {
+      "label": "SEARCH",
+      "title": "Search",
+      "intro": "Find a repair, a guide or a page."
+    },
+    "locations": {
+      "label": "SERVICE AREAS",
+      "title": "Areas we serve",
+      "intro": "Serving Basaksehir and nearby."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Sign up to get the latest news, updates and special offers",
+    "emailPlaceholder": "Email address",
+    "subscribe": "Subscribe",
+    "address": "LapFix\nBasaksehir\nIstanbul",
+    "columns": [
+      {
+        "title": "Common Repairs",
+        "links": [
+          {
+            "label": "Liquid Damage Repair",
+            "href": "/services/sivi-temasi-onarimi/"
+          },
+          {
+            "label": "Laptop Check and Fault Diagnosis",
+            "href": "/services/laptop-kontrolu-ve-ariza-tespiti/"
+          },
+          {
+            "label": "Audio Jack and Speaker Repair",
+            "href": "/services/ses-girisi-ve-hoparlor-onarimi/"
+          },
+          {
+            "label": "USB and HDMI Port Repair",
+            "href": "/services/usb-ve-hdmi-port-onarimi/"
+          },
+          {
+            "label": "Charging Port Repair",
+            "href": "/services/sarj-girisi-onarimi/"
+          },
+          {
+            "label": "Laptop Upgrades",
+            "href": "/services/laptop-yukseltme/"
+          },
+          {
+            "label": "Keyboard Repair",
+            "href": "/services/klavye-onarimi/"
+          },
+          {
+            "label": "Screen Replacement",
+            "href": "/services/ekran-degisimi/"
+          },
+          {
+            "label": "Battery Replacement",
+            "href": "/services/batarya-degisimi/"
+          },
+          {
+            "label": "Overheating and Fan Cleaning",
+            "href": "/services/asiri-isinma-ve-fan-temizligi/"
+          },
+          {
+            "label": "Motherboard Repair",
+            "href": "/services/anakart-onarimi/"
+          },
+          {
+            "label": "All repairs",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Our Services",
+        "links": [
+          {
+            "label": "Liquid Damage Repair",
+            "href": "/services/sivi-temasi-onarimi/"
+          },
+          {
+            "label": "Laptop Check and Fault Diagnosis",
+            "href": "/services/laptop-kontrolu-ve-ariza-tespiti/"
+          },
+          {
+            "label": "Audio Jack and Speaker Repair",
+            "href": "/services/ses-girisi-ve-hoparlor-onarimi/"
+          },
+          {
+            "label": "USB and HDMI Port Repair",
+            "href": "/services/usb-ve-hdmi-port-onarimi/"
+          },
+          {
+            "label": "Charging Port Repair",
+            "href": "/services/sarj-girisi-onarimi/"
+          },
+          {
+            "label": "Laptop Upgrades",
+            "href": "/services/laptop-yukseltme/"
+          },
+          {
+            "label": "Keyboard Repair",
+            "href": "/services/klavye-onarimi/"
+          },
+          {
+            "label": "Screen Replacement",
+            "href": "/services/ekran-degisimi/"
+          },
+          {
+            "label": "Battery Replacement",
+            "href": "/services/batarya-degisimi/"
+          },
+          {
+            "label": "Overheating and Fan Cleaning",
+            "href": "/services/asiri-isinma-ve-fan-temizligi/"
+          },
+          {
+            "label": "Motherboard Repair",
+            "href": "/services/anakart-onarimi/"
+          }
+        ]
+      },
+      {
+        "title": "Useful Links",
+        "links": [
+          {
+            "label": "Contact us",
+            "href": "/contact/"
+          },
+          {
+            "label": "About LapFix",
+            "href": "/about/"
+          },
+          {
+            "label": "News and updates",
+            "href": "/blog/"
+          },
+          {
+            "label": "How it works",
+            "href": "/about/"
+          },
+          {
+            "label": "Ask about a repair",
+            "href": "/contact/"
+          },
+          {
+            "label": "Business repairs",
+            "href": "/contact/"
+          },
+          {
+            "label": "Laptop repairs",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "All Rights Reserved.",
+    "company": "LapFix | Basaksehir, Istanbul",
+    "network": "LapFix"
+  },
+  "notFound": {
+    "title": "This page has gone missing",
+    "text": "The page you were looking for is not here. It may have moved, or the link may be out of date.",
+    "home": "Back to the home page"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Laptop playing up?",
+      "text": "Tell us the fault and we'll let you know what we can do. Screens, batteries and keyboards are our main repairs.",
+      "callLabel": "Call LapFix about a repair",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "LapFix contact taking a repair call"
+    },
+    "repairs": {
+      "label": "CORE REPAIRS",
+      "cta": "Speak to us about a repair"
+    },
+    "about": {
+      "title": "About LapFix",
+      "text": "LapFix repairs laptop screens, batteries and keyboards in Basaksehir, Istanbul. Tell us the fault and we'll explain what needs doing.",
+      "label": "USEFUL LINKS",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "LapFix contact"
+    },
+    "allTrades": {
+      "title": "Screens, batteries, keyboards",
+      "text": "Three core repairs, one place. Pick what you need.",
+      "cta": "View all repairs"
+    }
+  },
+  "search": {
+    "title": "Search",
+    "intro": "Find a repair, a guide or a page.",
+    "placeholder": "Search repairs and articles",
+    "label": "Search the site",
+    "cta": "Search",
+    "empty": "Nothing matched that search. Try a repair name, like “screen” or “battery”.",
+    "kindService": "Service",
+    "kindArticle": "Article"
+  },
+  "tagline": "Laptop repair in Basaksehir, Istanbul.",
+  "common": {
+    "home": "Home",
+    "services": "Services",
+    "allServices": "All services",
+    "allOurServices": "All our services",
+    "repairsIn": "Repairs in {place}",
+    "inPlace": "in {place}",
+    "allOf": "All {service}",
+    "somethingElse": "Something else",
+    "prevReviews": "Previous reviews",
+    "nextReviews": "Next reviews",
+    "rating": "{rating} out of 5",
+    "serviceIn": "{service} in {place}"
+  }
+}

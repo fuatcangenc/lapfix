@@ -1,0 +1,406 @@
+{
+  "header": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Sıvı teması onarımı",
+          "href": "/services/sivi-temasi-onarimi/"
+        },
+        {
+          "label": "Laptop kontrolü ve arıza tespiti",
+          "href": "/services/laptop-kontrolu-ve-ariza-tespiti/"
+        },
+        {
+          "label": "Ses girişi ve hoparlör onarımı",
+          "href": "/services/ses-girisi-ve-hoparlor-onarimi/"
+        },
+        {
+          "label": "USB ve HDMI port onarımı",
+          "href": "/services/usb-ve-hdmi-port-onarimi/"
+        },
+        {
+          "label": "Şarj girişi onarımı",
+          "href": "/services/sarj-girisi-onarimi/"
+        },
+        {
+          "label": "Laptop yükseltme",
+          "href": "/services/laptop-yukseltme/"
+        },
+        {
+          "label": "Klavye onarımı",
+          "href": "/services/klavye-onarimi/"
+        },
+        {
+          "label": "Ekran değişimi",
+          "href": "/services/ekran-degisimi/"
+        },
+        {
+          "label": "Batarya değişimi",
+          "href": "/services/batarya-degisimi/"
+        },
+        {
+          "label": "Aşırı ısınma ve fan temizliği",
+          "href": "/services/asiri-isinma-ve-fan-temizligi/"
+        },
+        {
+          "label": "Anakart onarımı",
+          "href": "/services/anakart-onarimi/"
+        }
+      ]
+    },
+    {
+      "label": "Onarımlar ve Kurulumlar",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Sıvı teması onarımı",
+          "href": "/services/sivi-temasi-onarimi/",
+          "children": [
+            {
+              "label": "Sıvı teması temizliği",
+              "href": "/services/sivi-temasi-onarimi/#sivi-temasi-temizligi"
+            },
+            {
+              "label": "Korozyon temizliği",
+              "href": "/services/sivi-temasi-onarimi/#korozyon-temizligi"
+            },
+            {
+              "label": "Anakart yıkama",
+              "href": "/services/sivi-temasi-onarimi/#anakart-yikama"
+            },
+            {
+              "label": "Klavye sıvı onarımı",
+              "href": "/services/sivi-temasi-onarimi/#klavye-sivi-onarimi"
+            },
+            {
+              "label": "Şarj devresi kontrolü",
+              "href": "/services/sivi-temasi-onarimi/#sarj-devresi-kontrolu"
+            }
+          ]
+        },
+        {
+          "label": "Laptop kontrolü ve arıza tespiti",
+          "href": "/services/laptop-kontrolu-ve-ariza-tespiti/",
+          "children": [
+            {
+              "label": "Arıza tespiti",
+              "href": "/services/laptop-kontrolu-ve-ariza-tespiti/#ariza-tespiti"
+            },
+            {
+              "label": "Donanım kontrolü",
+              "href": "/services/laptop-kontrolu-ve-ariza-tespiti/#donanim-kontrolu"
+            },
+            {
+              "label": "Batarya sağlık testi",
+              "href": "/services/laptop-kontrolu-ve-ariza-tespiti/#batarya-saglik-testi"
+            },
+            {
+              "label": "Depolama testi",
+              "href": "/services/laptop-kontrolu-ve-ariza-tespiti/#depolama-testi"
+            },
+            {
+              "label": "Isınma testi",
+              "href": "/services/laptop-kontrolu-ve-ariza-tespiti/#isinma-testi"
+            }
+          ]
+        },
+        {
+          "label": "Ses girişi ve hoparlör onarımı",
+          "href": "/services/ses-girisi-ve-hoparlor-onarimi/",
+          "children": [
+            {
+              "label": "Hoparlör onarımı",
+              "href": "/services/ses-girisi-ve-hoparlor-onarimi/#hoparlor-onarimi"
+            },
+            {
+              "label": "Kulaklık girişi onarımı",
+              "href": "/services/ses-girisi-ve-hoparlor-onarimi/#kulaklik-girisi-onarimi"
+            },
+            {
+              "label": "Ses kablosu kontrolü",
+              "href": "/services/ses-girisi-ve-hoparlor-onarimi/#ses-kablosu-kontrolu"
+            },
+            {
+              "label": "Mikrofon kontrolü",
+              "href": "/services/ses-girisi-ve-hoparlor-onarimi/#mikrofon-kontrolu"
+            },
+            {
+              "label": "Ses sürücüsü testi",
+              "href": "/services/ses-girisi-ve-hoparlor-onarimi/#ses-surucusu-testi"
+            }
+          ]
+        },
+        {
+          "label": "USB ve HDMI port onarımı",
+          "href": "/services/usb-ve-hdmi-port-onarimi/",
+          "children": [
+            {
+              "label": "USB port onarımı",
+              "href": "/services/usb-ve-hdmi-port-onarimi/#usb-port-onarimi"
+            },
+            {
+              "label": "HDMI port onarımı",
+              "href": "/services/usb-ve-hdmi-port-onarimi/#hdmi-port-onarimi"
+            },
+            {
+              "label": "Kulaklık girişi onarımı",
+              "href": "/services/usb-ve-hdmi-port-onarimi/#kulaklik-girisi-onarimi"
+            },
+            {
+              "label": "Port temizliği",
+              "href": "/services/usb-ve-hdmi-port-onarimi/#port-temizligi"
+            },
+            {
+              "label": "Kırık port değişimi",
+              "href": "/services/usb-ve-hdmi-port-onarimi/#kirik-port-degisimi"
+            }
+          ]
+        },
+        {
+          "label": "Şarj girişi onarımı",
+          "href": "/services/sarj-girisi-onarimi/",
+          "children": [
+            {
+              "label": "Şarj soketi değişimi",
+              "href": "/services/sarj-girisi-onarimi/#sarj-soketi-degisimi"
+            },
+            {
+              "label": "DC giriş onarımı",
+              "href": "/services/sarj-girisi-onarimi/#dc-giris-onarimi"
+            },
+            {
+              "label": "Gevşek soket onarımı",
+              "href": "/services/sarj-girisi-onarimi/#gevsek-soket-onarimi"
+            },
+            {
+              "label": "Şarj kablosu kontrolü",
+              "href": "/services/sarj-girisi-onarimi/#sarj-kablosu-kontrolu"
+            },
+            {
+              "label": "USB-C soket onarımı",
+              "href": "/services/sarj-girisi-onarimi/#usb-c-soket-onarimi"
+            }
+          ]
+        },
+        {
+          "label": "Laptop yükseltme",
+          "href": "/services/laptop-yukseltme/",
+          "children": [
+            {
+              "label": "SSD değişimi",
+              "href": "/services/laptop-yukseltme/#ssd-degisimi"
+            },
+            {
+              "label": "RAM yükseltme",
+              "href": "/services/laptop-yukseltme/#ram-yukseltme"
+            },
+            {
+              "label": "Veri aktarımı",
+              "href": "/services/laptop-yukseltme/#veri-aktarimi"
+            },
+            {
+              "label": "Uyumluluk kontrolü",
+              "href": "/services/laptop-yukseltme/#uyumluluk-kontrolu"
+            },
+            {
+              "label": "Kurulum sonrası test",
+              "href": "/services/laptop-yukseltme/#kurulum-sonrasi-test"
+            }
+          ]
+        },
+        {
+          "label": "Klavye onarımı",
+          "href": "/services/klavye-onarimi/",
+          "children": [
+            {
+              "label": "Key replacement",
+              "href": "/services/klavye-onarimi/#key-replacement"
+            },
+            {
+              "label": "Keyboard cleaning",
+              "href": "/services/klavye-onarimi/#keyboard-cleaning"
+            },
+            {
+              "label": "Spill cleanup",
+              "href": "/services/klavye-onarimi/#spill-cleanup"
+            },
+            {
+              "label": "Keyboard backlight fix",
+              "href": "/services/klavye-onarimi/#keyboard-backlight-fix"
+            },
+            {
+              "label": "Keyboard cable swap",
+              "href": "/services/klavye-onarimi/#keyboard-cable-swap"
+            },
+            {
+              "label": "Trackpad repair",
+              "href": "/services/klavye-onarimi/#trackpad-repair"
+            }
+          ]
+        },
+        {
+          "label": "Ekran değişimi",
+          "href": "/services/ekran-degisimi/",
+          "children": [
+            {
+              "label": "LCD panel swap",
+              "href": "/services/ekran-degisimi/#lcd-panel-swap"
+            },
+            {
+              "label": "Backlight repair",
+              "href": "/services/ekran-degisimi/#backlight-repair"
+            },
+            {
+              "label": "Hinge repair",
+              "href": "/services/ekran-degisimi/#hinge-repair"
+            },
+            {
+              "label": "Touchscreen replacement",
+              "href": "/services/ekran-degisimi/#touchscreen-replacement"
+            },
+            {
+              "label": "Display cable fix",
+              "href": "/services/ekran-degisimi/#display-cable-fix"
+            },
+            {
+              "label": "Bezel replacement",
+              "href": "/services/ekran-degisimi/#bezel-replacement"
+            }
+          ]
+        },
+        {
+          "label": "Batarya değişimi",
+          "href": "/services/batarya-degisimi/",
+          "children": [
+            {
+              "label": "Battery diagnostics",
+              "href": "/services/batarya-degisimi/#battery-diagnostics"
+            },
+            {
+              "label": "Battery install",
+              "href": "/services/batarya-degisimi/#battery-install"
+            },
+            {
+              "label": "Charging test",
+              "href": "/services/batarya-degisimi/#charging-test"
+            },
+            {
+              "label": "Battery calibration",
+              "href": "/services/batarya-degisimi/#battery-calibration"
+            },
+            {
+              "label": "Power adapter check",
+              "href": "/services/batarya-degisimi/#power-adapter-check"
+            },
+            {
+              "label": "Swollen battery check",
+              "href": "/services/batarya-degisimi/#swollen-battery-check"
+            }
+          ]
+        },
+        {
+          "label": "Aşırı ısınma ve fan temizliği",
+          "href": "/services/asiri-isinma-ve-fan-temizligi/",
+          "children": [
+            {
+              "label": "Fan temizliği",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#fan-temizligi"
+            },
+            {
+              "label": "Termal macun yenileme",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#termal-macun-yenileme"
+            },
+            {
+              "label": "Hava kanalı temizliği",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#hava-kanali-temizligi"
+            },
+            {
+              "label": "Aşırı ısınma testi",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#asiri-isinma-testi"
+            },
+            {
+              "label": "Fan değişimi",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#fan-degisimi"
+            }
+          ]
+        },
+        {
+          "label": "Anakart onarımı",
+          "href": "/services/anakart-onarimi/",
+          "children": [
+            {
+              "label": "Anakart arıza tespiti",
+              "href": "/services/anakart-onarimi/#anakart-ariza-tespiti"
+            },
+            {
+              "label": "Kısa devre onarımı",
+              "href": "/services/anakart-onarimi/#kisa-devre-onarimi"
+            },
+            {
+              "label": "Lehim onarımı",
+              "href": "/services/anakart-onarimi/#lehim-onarimi"
+            },
+            {
+              "label": "Çip değişimi",
+              "href": "/services/anakart-onarimi/#cip-degisimi"
+            },
+            {
+              "label": "Güç devresi onarımı",
+              "href": "/services/anakart-onarimi/#guc-devresi-onarimi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Bize Ulaşın",
+          "href": "/contact/"
+        },
+        {
+          "label": "Hakkımızda",
+          "href": "/about/"
+        },
+        {
+          "label": "Haberler ve Güncellemeler",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "Tüm İşlemler",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/"
+    },
+    {
+      "label": "Hizmetlerimiz",
+      "href": "/services/"
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/"
+    },
+    {
+      "label": "Haberler",
+      "href": "/blog/"
+    },
+    {
+      "label": "Bize Ulaşın",
+      "href": "/contact/"
+    }
+  ]
+}
